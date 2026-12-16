@@ -1,0 +1,9 @@
+---
+interface Props {
+  /** Font size in px. */
+  size: number;
+}
+
+const { size } = Astro.props;
+---
+<span class="wordmark" style={`font-size: ${size}px`}>MTG<span class="wm-ban">BAN</span></span>

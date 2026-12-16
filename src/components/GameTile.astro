@@ -1,0 +1,19 @@
+---
+import type { Game } from '../data/games';
+import Wordmark from './Wordmark.astro';
+
+interface Props {
+  game: Game;
+}
+
+const { game } = Astro.props;
+---
+<a class="tile" href={game.url} aria-label={`${game.name} on BAN, ${game.host}`}>
+  <img src={game.icon} alt="" width="56" height="56" loading="lazy" />
+  <span class="tile-text">
+    <Wordmark size={21} />
+    <span class="tile-label">{game.label}</span>
+    <span class="tile-host">{game.host}</span>
+  </span>
+  <span class="go" aria-hidden="true">→</span>
+</a>
