@@ -1,0 +1,12 @@
+---
+interface Props {
+  tagline: string;
+}
+
+const { tagline } = Astro.props;
+---
+<section id="top" class="hero">
+  <p class="eyebrow">ban.cards</p>
+  <h1>Every store's prices.<br />Every game you play.</h1>
+  <p class="lede">{tagline} Pick your game to get started.</p>
+</section>

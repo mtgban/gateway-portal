@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import GameGrid from '../components/GameGrid.astro';
+import About from '../components/About.astro';
+import WhatsNew from '../components/WhatsNew.astro';
+import Footer from '../components/Footer.astro';
+
+const tagline = 'Card prices and buylist offers from every major store, compared in one search.';
+---
+<Base title="BAN: card prices for every game" description={tagline}>
+  <Header />
+  <main>
+    <Hero tagline={tagline} />
+    <GameGrid />
+    <About />
+    <WhatsNew />
+  </main>
+  <Footer />
+</Base>

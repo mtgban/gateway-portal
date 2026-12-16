@@ -1,0 +1,13 @@
+# DigitalOcean App Platform spec for the ban.cards landing page.
+# A static site: App Platform runs the build and serves dist/. No server runs.
+# The ban.cards domain is added in the App Platform dashboard (not here).
+name: gateway-portal
+static_sites:
+  - name: gateway-portal
+    github:
+      repo: mtgban/gateway-portal
+      branch: master
+      deploy_on_push: true
+    environment_slug: node-js
+    build_command: npm ci && npm run build
+    output_dir: dist
