@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { games } from '../src/data/games';
 
 describe('games', () => {
-  it('lists the nine games in order', () => {
+  it('lists the eight games in order', () => {
     expect(games.map((g) => g.id)).toEqual([
       'magic',
       'pokemon',
@@ -12,7 +12,6 @@ describe('games', () => {
       'riftbound',
       'fleshandblood',
       'gundam',
-      'palworld',
     ]);
   });
 
@@ -26,7 +25,6 @@ describe('games', () => {
       'riftbound.ban.cards',
       'fab.ban.cards',
       'gundam.ban.cards',
-      'palworld.ban.cards',
     ]);
   });
 

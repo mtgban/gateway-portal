@@ -35,7 +35,6 @@ const entries: GameEntry[] = [
   { id: 'riftbound', name: 'Riftbound', subdomain: 'riftbound' },
   { id: 'fleshandblood', name: 'Flesh and Blood', subdomain: 'fab' },
   { id: 'gundam', name: 'Gundam', subdomain: 'gundam' },
-  { id: 'palworld', name: 'Palworld', subdomain: 'palworld' },
 ];
 
 export const games: readonly Game[] = entries.map((e) => {
